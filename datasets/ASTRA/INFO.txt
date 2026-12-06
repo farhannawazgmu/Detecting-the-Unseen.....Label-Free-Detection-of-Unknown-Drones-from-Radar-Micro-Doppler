@@ -1,0 +1,13 @@
+ASTRA: Micro-Doppler Aerial Classification Dataset
+==================================================
+Synthetic, physics-inspired. 
+Classes: bird, drone, aircraft, stealth UAV.
+
+Download:
+  https://www.kaggle.com/datasets/mithula05/micro-doppler-aerial-classification-dataset
+Paper reference [18]: Mithula Gokul, ASTRA, Kaggle, 2025.
+
+Put this file here:
+  datasets/ASTRA/astra_dataset.csv
+The CSV has one row per recording: 300 feature values then the class label.
+150 recordings per class are used (Table 3).

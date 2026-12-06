@@ -1,0 +1,17 @@
+DIAT-uSAT micro-Doppler signature dataset
+=========================================
+Real spectrogram images (jet colormap). 
+Six classes: 3-long-blade rotor, 3-short-blade rotor, Bird, Bird+mini-helicopter, drone, RC plane.
+
+Download:
+  https://ieee-dataport.org/documents/diat-msat-micro-doppler-signature-dataset-small-unmanned-aerial-vehicle
+Paper reference [21]: P. K. Rai et al., DIAT-uSAT, IEEE DataPort, 2021.
+
+This dataset is run by ../codes/run_diat_on_pc.py (not inside the notebook), because the full run is slow.
+Put the official class zips in one folder and set
+DATA_DIR at the top of that script to point to it:
+  3_long_blade_rotor.zip, 3_short_blade_rotor_1.zip, 3_short_blade_rotor_2.zip,
+  Bird.zip, Bird+mini-helicopter_1.zip, Bird+mini-helicopter_2.zip,
+  drone_1.zip, drone_2.zip, RC plane_1.zip, RC plane_2.zip
+150 images per class are used (Table 3). 
+The saved result is in codes/results_cache/diat_results.csv.

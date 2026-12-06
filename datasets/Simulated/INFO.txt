@@ -1,0 +1,11 @@
+Simulated micro-Doppler (Chen model)
+=====================================
+No download. This dataset is generated from the Chen micro-Doppler model.
+
+How to build it:
+  python ../codes/generate_simulated_dataset.py
+This writes one folder per type (quad, hexa, quad3, bigquad) with .npy raw recordings.
+The notebook also builds it live, so we do not need to run this by hand.
+
+Paper reference [1]: V. C. Chen et al., Micro-Doppler effect in radar, 2006.
+Classes: quad, hexa, quad3, bigquad. 30 recordings per class are used (Table 3).

@@ -1,0 +1,14 @@
+Real Doppler RAD-DAR database
+=============================
+Real range-Doppler radar. 
+Classes: Drones, Cars, People. This is our velocity-profile dataset.
+
+Download:
+  https://www.kaggle.com/datasets/iroldan/real-doppler-raddar-database
+Paper reference [20]: I. Roldan et al., DopplerNet, IET Radar, Sonar & Navigation, 2020.
+
+Layout the code expects:
+  datasets/RAD-DAR/Drones/<session>/*.csv
+  datasets/RAD-DAR/Cars/<session>/*.csv
+  datasets/RAD-DAR/People/<session>/*.csv
+Each .csv is one 11 x 61 range-Doppler map. 180 recordings per class are used (Table 3).

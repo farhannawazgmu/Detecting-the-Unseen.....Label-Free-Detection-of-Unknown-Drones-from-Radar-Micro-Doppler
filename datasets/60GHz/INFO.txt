@@ -1,0 +1,12 @@
+Millimeter-Wave 60 GHz Radar Measurements of UAS and Birds
+==========================================================
+Real 60 GHz mmWave radar cubes. 
+Classes used: bird, Mavic, Phantom (the clutter "pole" class and the static "_still" captures are dropped).
+
+Download:
+  https://ieee-dataport.org/open-access/millimeter-wave-60-ghz-radar-measurements-uas-and-birds
+Paper reference [22]: VTT Technical Research Centre of Finland, IEEE DataPort, 2021.
+
+This dataset is run by ../codes/run_60ghz_on_pc.py (not inside the notebook). Put the .pkl
+files in one folder and set DATA_DIR at the top of that script to point to it. Each .pkl is a
+complex cube (1000 x 128 x 168). The saved result is in codes/results_cache/mmw60ghz_results.csv.

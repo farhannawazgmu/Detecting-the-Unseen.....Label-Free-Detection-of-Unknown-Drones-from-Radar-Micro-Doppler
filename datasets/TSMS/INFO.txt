@@ -1,0 +1,16 @@
+TSMS: Time-Synchronized Multi-Sensor drone dataset
+==================================================
+Real, 24 GHz continuous-wave radar. 
+Classes: Inspire 2, Matrice 30, Mavic 2 Pro, Phantom 4 Pro.
+
+Download:
+  Nature Scientific Data (2026), paper reference [19]:
+  Seung-Kyu Han and Young-Ho Jung, "A time-synchronized multi-sensor drone
+  dataset acquired from multiple radars and RF receiver", Scientific Data 13:407.
+
+Layout the code expects (the main comparison uses 10 m):
+  datasets/TSMS/10m/Inspire 2/*.mat
+  datasets/TSMS/10m/Matrice 30/*.mat
+  datasets/TSMS/10m/Mavic 2 Pro/*.mat
+  datasets/TSMS/10m/Phantom 4 Pro/*.mat
+Each .mat has a complex I/Q field named "data". 50 recordings per class are used (Table 3).
